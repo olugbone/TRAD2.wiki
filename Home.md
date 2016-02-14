@@ -1,3 +1,3 @@
-Welcome to the Target Resolution Adaptive Delivery.
+Target Resolution Adaptive Delivery (TRAD) for video/screen coding transmission.
 
  
